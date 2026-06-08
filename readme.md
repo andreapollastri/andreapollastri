@@ -8,8 +8,6 @@
 
 <hr>
 
-**About me:** I craft awesome web applications using Laravel and Filament. I actively contribute to open source, and think about security more than I probably should. Most importantly, I treat AI as a sharp tool, not a replacement for thinking.
+I've been writing code for over twenty years. Lately, thanks first to Laravel and then to AI, I write a little less of it — without ever giving up the urge to dig deeper, keep learning, and stay curious about software development.
 
-**Selected experience:** [WPP](https://wpp.com) · [Docebo](https://docebo.com) · [Musement](https://www.tuimusement.com)
-
-**Off-screen:** Musician · Live sound engineer for [Star Service](https://star-service.it) · [AIS](https://www.aisitalia.it) sommelier · [ONAF](https://www.onaf.it/) taster · Proud home cook
+Over the years I've shipped code for WPP, Docebo, and Musement. I'm an active open source contributor, and when I'm not at the computer I annoy my neighbors playing the bass or explore the world alongside Chiara.
