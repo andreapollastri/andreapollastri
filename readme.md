@@ -1,13 +1,16 @@
-<div align="center">
+<a href="https://web.ap.it/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./github-cover-dark.svg">
+    <img src="./github-cover-light.svg" width="100%" alt="Andrea Pollastri — Software Developer and creator of Cipi. Based in Milan, Italy. Coding since 2005. Visit web.ap.it">
+  </picture>
+</a>
 
-# Andrea Pollastri
+I build web applications with Laravel and write open source tools for PHP developers. I created and maintain [Cipi](https://cipi.sh), a self-hosted platform for provisioning servers and deploying Laravel and PHP applications.
 
-**Made in Italy in 1986 · Based in Milan · Coding websites and software since 2005**
+I've been writing code since 2005, including at WPP, Musement and Docebo. These days I work on banking and insurance software at Excellence Innovation, where I introduced a spec-driven approach to AI-assisted development across roughly 70 projects.
 
-</div>
+I use AI to write less code. I still want to understand every change I ship.
 
-<hr>
+Away from the keyboard, I annoy my neighbours by playing bass or explore the world with my wife, Chiara.
 
-I've been writing code for over twenty years. Lately, thanks first to Laravel and then to AI, I write a little less of it — without ever giving up the urge to dig deeper, keep learning, and stay curious about software development.
-
-Over the years I've shipped code for WPP, Docebo, and Musement. I'm an active open source contributor, and when I'm not at the computer I annoy my neighbors playing the bass or explore the world alongside Chiara.
+[More projects and articles on web.ap.it](https://web.ap.it/)
