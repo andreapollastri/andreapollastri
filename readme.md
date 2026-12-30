@@ -7,7 +7,7 @@
 
 I build web applications with Laravel and write open source tools for PHP developers. I created and maintain [Cipi](https://cipi.sh), a self-hosted platform for provisioning servers and deploying Laravel and PHP applications.
 
-I've been writing code since 2005, including at WPP, Musement and Docebo. These days I work on banking and insurance software at Excellence Innovation, where I introduced a spec-driven approach to AI-assisted development across roughly 70 projects.
+I've been writing code since 2005, including at WPP, Musement and Docebo.
 
 I use AI to write less code. I still want to understand every change I ship.
 
